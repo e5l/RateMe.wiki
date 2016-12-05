@@ -1,7 +1,7 @@
 **user picture**
 
 1. sign in
-2. upload photo
+2. Upload photo
 3. Click PLAY button
 
 **GAME**
