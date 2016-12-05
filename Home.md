@@ -1,4 +1,5 @@
 **user picture**
+
 1. sign in
 2. upload photo
 3. Click PLAY button
