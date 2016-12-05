@@ -4,8 +4,9 @@
 3. Click PLAY button
 
 **GAME**
+
 1. Display 2 photos
-2. Select one of them
-3. Display my photo with somebody photo
-4. Selection progress
-5. Repeat
+1. Select one of them
+1. Display my photo with somebody photo
+1. Selection progress
+1. Repeat
